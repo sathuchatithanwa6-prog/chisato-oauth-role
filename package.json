@@ -1,0 +1,11 @@
+{
+  "name": "chisato-oauth-role",
+  "version": "1.0.0",
+  "main": "oauth-role-server.js",
+  "scripts": {
+    "start": "node oauth-role-server.js"
+  },
+  "dependencies": {
+    "express": "^4.21.0"
+  }
+}
